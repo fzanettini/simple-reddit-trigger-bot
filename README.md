@@ -1,6 +1,6 @@
 # 🤖 Reddit Trigger Bot
 
-[![CI](https://github.com/fzanettini/simple-reddit-trigger-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/fzanettini/simple-reddit-trigger-bot/actions/workflows/ci.yml)
+[![CI](https://github.com/fzanettini/simple-reddit-trigger-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/fzanettini/simple-reddit-trigger-bot/actions/workflows/ci.yml) [![Latest release](https://img.shields.io/github/v/release/fzanettini/simple-reddit-trigger-bot)](https://github.com/fzanettini/simple-reddit-trigger-bot/releases/latest) [![Docker image](https://img.shields.io/badge/docker-ghcr.io-2496ED?logo=docker&logoColor=white)](https://github.com/users/fzanettini/packages/container/package/simple-reddit-trigger-bot) [![License](https://img.shields.io/github/license/fzanettini/simple-reddit-trigger-bot)](LICENSE) [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/downloads/) [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 
 A Python bot that monitors a set of subreddits for trigger words, and replies whenever someone tags it, with a random pre-approved message. Configuration is stored in **PostgreSQL** and editable live via a **web UI** — no restarts needed.
 
