@@ -1,5 +1,7 @@
 # 🤖 Reddit Trigger Bot
 
+[![CI](https://github.com/fzanettini/simple-reddit-trigger-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/fzanettini/simple-reddit-trigger-bot/actions/workflows/ci.yml)
+
 A Python bot that monitors a set of subreddits for trigger words, and replies whenever someone tags it, with a random pre-approved message. Configuration is stored in **PostgreSQL** and editable live via a **web UI** — no restarts needed.
 
 ---
